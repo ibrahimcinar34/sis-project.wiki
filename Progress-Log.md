@@ -1,0 +1,9 @@
+# Progress log
+
+## 17.12.2026
+- Repository recreated with a clean history: initial commit on `main`, `develop` branch, both branches protected.
+- 12 issues with labels and 3 milestones; project board "SIS Term Project".
+- Work merged into `develop` through pull requests #13–#23: PR template, CMake, validation, logging, repository with transactions, CLI, tests, Dockerfile, Bash scripts, CI, documentation.
+- CI green on the CI and documentation pull requests (shellcheck, build + 25 tests, Docker image).
+- Docker Hub image `ibrahim34fbu/sis-project-app` built for amd64 + arm64; the amd64 image was pulled and the tests ran inside it.
+- Next: release v1.0 (#12), presentation slides.
