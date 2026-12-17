@@ -6,4 +6,5 @@
 - Work merged into `develop` through pull requests #13–#23: PR template, CMake, validation, logging, repository with transactions, CLI, tests, Dockerfile, Bash scripts, CI, documentation.
 - CI green on the CI and documentation pull requests (shellcheck, build + 25 tests, Docker image).
 - Docker Hub image `ibrahim34fbu/sis-project-app` built for amd64 + arm64; the amd64 image was pulled and the tests ran inside it.
-- Next: release v1.0 (#12), presentation slides.
+- Release v1.0: pull request #24 (develop → main, CI green), tag `v1.0`, GitHub release. CI on the tag pushed `ibrahim34fbu/sis-project-app:v1.0` and `:latest` (amd64 + arm64).
+- Next: presentation slides.
