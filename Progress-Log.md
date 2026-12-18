@@ -12,3 +12,4 @@
 - Presentation slides added (issue #25, pull request #26) and brought to `main` with pull request #27; CI green.
 - Demo commands checked before the presentation: `./sis import samples/students_bad.csv` (exit code 2, rollback, nothing saved) and `./sis logs`.
 - Project folder zipped for the Blackboard submission.
+- Checked the project against the assignment rules (issue #28, pull requests #29 and #30): error trap added to `status.sh` and `./sis`, References section in README, technical decisions written in issues #5–#10.
