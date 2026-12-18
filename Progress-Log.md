@@ -13,3 +13,4 @@
 - Demo commands checked before the presentation: `./sis import samples/students_bad.csv` (exit code 2, rollback, nothing saved) and `./sis logs`.
 - Project folder zipped for the Blackboard submission.
 - Checked the project against the assignment rules (issue #28, pull requests #29 and #30): error trap added to `status.sh` and `./sis`, References section in README, technical decisions written in issues #5–#10.
+- Demo rehearsal from a clean state found two problems, both fixed: `start.sh` recreated the app container on the second run because BuildKit attestations changed the image ID (issue #31, pull requests #32/#33), and demo step 8 failed name validation before the duplicate ID check (issue #34, pull requests #35/#36).
