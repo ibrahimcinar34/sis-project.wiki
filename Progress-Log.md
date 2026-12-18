@@ -7,4 +7,8 @@
 - CI green on the CI and documentation pull requests (shellcheck, build + 25 tests, Docker image).
 - Docker Hub image `ibrahim34fbu/sis-project-app` built for amd64 + arm64; the amd64 image was pulled and the tests ran inside it.
 - Release v1.0: pull request #24 (develop → main, CI green), tag `v1.0`, GitHub release. CI on the tag pushed `ibrahim34fbu/sis-project-app:v1.0` and `:latest` (amd64 + arm64).
-- Next: presentation slides.
+
+## 18.12.2026
+- Presentation slides added (issue #25, pull request #26) and brought to `main` with pull request #27; CI green.
+- Demo commands checked before the presentation: `./sis import samples/students_bad.csv` (exit code 2, rollback, nothing saved) and `./sis logs`.
+- Project folder zipped for the Blackboard submission.
